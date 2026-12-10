@@ -2,7 +2,7 @@
 
 ## 1,000 open tools, one builder, all verifiable
 
-Numbers as of November 16, 2026, updated November 20, 2026. Every figure on this page is regenerated from the program's own records, listed under Counting Rules below. The published count moves only on verified read back from the public surfaces, never on build counts.
+Numbers as of December 8, 2026, updated December 10, 2026. Every figure on this page is regenerated from the program's own records, listed under Counting Rules below. The published count moves only on verified read back from the public surfaces, never on build counts.
 
 ## The three numbers that matter
 
@@ -10,23 +10,23 @@ Numbers as of November 16, 2026, updated November 20, 2026. Every figure on this
 |---|---|
 | Tools built | 1,013 |
 | Tools parity validated | 1,013 |
-| Tools published and verified live | 482 |
+| Tools published and verified live | 790 |
 
-Built, validated, and published are three separate numbers on purpose. The gap between the first two and the third is the publish train's remaining work: 531 tools. On November 1, 2026, the verified count was 51. Publish waves 20 to 27 moved it to 393, and waves 28 and 29 plus a single unit publish moved it to 482. A further publish wave is in progress.
+Built, validated, and published are three separate numbers on purpose. The gap between the first two and the third is the publish train's remaining work: 223 tools. On November 1, 2026, the verified count was 51. Publish waves 20 to 27 moved it to 393, waves 28 and 29 plus a single unit publish moved it to 482, Wave 30 moved it to 525, Wave 31 moved it to 570, and waves 32 to 36 moved it to 790.
 
 ## Published, by surface
 
-Each of the 482 published tools was verified on every surface below at its release closeout. The surfaces must agree with each other, or the tool does not count.
+Each of the 790 published tools was verified on every surface below at its release closeout. The surfaces must agree with each other, or the tool does not count.
 
 | Surface | Verified |
 |---|---|
-| GitHub source repository and release | 482 of 482 |
-| npm package, latest equal to release version | 482 of 482 |
-| GHCR container image, version and latest tags | 482 of 482 |
-| MCP Registry entry, active and latest, npm plus OCI | 482 of 482 |
-| Final verification pass | Passed, 482 of 482 |
+| GitHub source repository and release | 790 of 790 |
+| npm package, latest equal to release version | 790 of 790 |
+| GHCR container image, version and latest tags | 790 of 790 |
+| MCP Registry entry, active and latest, npm plus OCI | 790 of 790 |
+| Final verification pass | Passed, 790 of 790 |
 
-Final verification is a Shipcheck verdict of GO. Where Shipcheck itself could not render a verdict for a network reason, an independent verify-published ALL PASS read back on every surface closed the unit instead. Wave 27 closed 11 units that second way. Waves 28 and 29 and the single unit publish that followed closed all 89 of their units with a Shipcheck verdict of GO.
+Final verification is a Shipcheck verdict of GO. Where Shipcheck itself could not render a verdict for a network reason, an independent verify-published ALL PASS read back on every surface closed the unit instead. Wave 27 closed 11 units that second way. Waves 28 and 29 and the single unit publish that followed closed all 89 of their units with a Shipcheck verdict of GO. Wave 30 closed all 43 of its units with a Shipcheck verdict of GO. Wave 31 closed all 45 of its units with a Shipcheck verdict of GO, and an independent verify-published pass over all 45 read back ALL PASS on November 30, 2026. Waves 32 to 36 each closed 44 units with a Shipcheck verdict of GO, 220 units in all; Wave 36 also read back ALL PASS on an independent verify-published pass over all 44 units.
 
 ## The wider fleet
 
@@ -57,8 +57,8 @@ Final verification is a Shipcheck verdict of GO. Where Shipcheck itself could no
 
 ## Where each figure comes from
 
-- Built and parity validated: the rebuild program scoreboard and build records (~/workspace/mcp-rebuild-100/SCOREBOARD.md, totals after reserve builds, November 2, 2026, and census after the linkledger single unit publish, November 16, 2026).
-- Published and per surface verification: the publish train closeout records (~/workspace/mcp-rebuild-100/PUBLISH-WAVES.md, Wave 29 closeout and linkledger single unit closeout, November 16, 2026).
+- Built and parity validated: the rebuild program scoreboard and build records (~/workspace/mcp-rebuild-100/SCOREBOARD.md, totals after reserve builds, November 2, 2026, and census after Wave 36, December 8, 2026).
+- Published and per surface verification: the publish train closeout records (~/workspace/mcp-rebuild-100/PUBLISH-WAVES.md, Wave 36 closeout, December 8, 2026).
 - Catalog: the ProdForge directory staging count recorded at the November 1, 2026 closeout.
 - npm liveness and downloads: the fleet traction report generated November 1, 2026 (TRACTION.md).
 - Policy index: the live Greenlight index totals (updated October 30, 2026) and the scan state file (November 1, 2026).
